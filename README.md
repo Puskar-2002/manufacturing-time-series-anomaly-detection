@@ -1,9 +1,6 @@
 # manufacturing-time-series-anomaly-detection
 Time-Series Manufacturing Sensor Anomaly Detection using Isolation Forest and Statistical Methods (Python, Pandas, scikit-learn, Matplotlib)
 
-# manufacturing-sensor-anomaly-detection
-Time-series anomaly detection on manufacturing sensor data using Python, Pandas, scikit-learn, and Matplotlib.
-
 # 🏭 Manufacturing Sensor Data Anomaly Detection
 
 ## 📌 Project Overview
